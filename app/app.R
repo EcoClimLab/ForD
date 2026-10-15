@@ -57,28 +57,21 @@ source_link <- function(x) {
           htmlEscape(url, attribute = TRUE), htmlEscape(text))
 }
 
-record_html <- function(key, doi, precision) {
-  study <- if (is.na(key)) "Unnamed study" else htmlEscape(key)
-  prec <- if (is.na(precision)) "not recorded" else htmlEscape(precision)
+# A record's popup entry is its source link; the few records without a usable
+# DOI or URL fall back to their citation key as plain text
+record_html <- function(key, doi) {
   link <- source_link(doi)
-  paste0(
-    "<b>", study, "</b>", if (nzchar(link)) paste0("<br>", link),
-    "<br><small>Coordinate precision: ", prec, "</small>"
-  )
+  if (nzchar(link)) link else if (is.na(key)) "" else htmlEscape(key)
 }
 
 # Records sharing a site and driver would stack as identical markers, hiding
-# all but one popup, so they are merged into one marker. Identical entries
-# (e.g. repeat records from one study) are listed once with a count.
+# all but one popup, so they are merged into one marker listing each source
+# once
 ford$record <- mapply(record_html, ford$primary.citation.key,
-                      ford$primary.citation.doi, ford$coordinate.precision)
+                      ford$primary.citation.doi)
 sites <- aggregate(
   record ~ DriverGroup + lat + long, data = ford,
-  FUN = function(r) {
-    n <- table(factor(r, levels = unique(r)))
-    counts <- ifelse(n > 1, paste0("<br><small>", n, " records</small>"), "")
-    paste(paste0(names(n), counts), collapse = "<hr>")
-  }
+  FUN = function(r) paste(unique(r[nzchar(r)]), collapse = "<br>")
 )
 names(sites)[names(sites) == "record"] <- "records"
 sites$popup <- paste0(
