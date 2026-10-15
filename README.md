@@ -21,6 +21,10 @@ This database was compiled as part of a global review of drivers of forest bioma
 
 See `metadata.csv` for full field definitions and `data_procedure.md` for the inclusion criteria and driver classification scheme used to compile the database.
 
+## Interactive map
+
+Explore the records on an interactive map at **https://ecoclimlab.github.io/ForD/**, where each driver category can be shown or hidden. Records with `DriverGroup` "other" are not shown on the map. The map is a [Shinylive](https://posit-dev.github.io/r-shinylive/) app (source in `app/`) that runs entirely in the browser; it is rebuilt automatically whenever `ForD.csv` or the app changes on `main`. The first load can take several seconds.
+
 ## Driver category scheme
 
 The `DriverGroup` field assigns each record to one of the following categories based on its primary proximate driver:
@@ -33,7 +37,7 @@ The `DriverGroup` field assigns each record to one of the following categories b
 | wildfire |
 | fuelwood harvest |
 | logging & forestry |
-| permanent agriculture |
+| long-term agriculture |
 | shifting agriculture |
 | mining & energy |
 | settlements & infrastructure |

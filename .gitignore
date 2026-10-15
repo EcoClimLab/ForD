@@ -1,0 +1,6 @@
+# Build artifacts for the Shinylive map (created by the deploy workflow)
+app/ForD.csv
+site/
+.Rproj.user/
+.Rhistory
+.DS_Store
