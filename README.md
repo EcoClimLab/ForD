@@ -7,7 +7,9 @@ Records were compiled from the primary scientific literature and represent indiv
 
 This database was compiled as part of a global review of drivers of forest biomass loss:
 
-> Anderson-Teixeira et al. (*in preparation*). Global drivers and mitigation of live forest biomass loss. *[Global Change Biology]*. DOI: [placeholder]
+> Anderson-Teixeira et al. (*in press*). Global drivers and mitigation of live forest biomass loss. *[Global Change Biology]*. DOI: [placeholder]
+
+Users of this database should cite the above publication when using ForD in their research.
 
 ## Database contents
 
