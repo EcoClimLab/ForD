@@ -3,7 +3,7 @@
 ForD is a global database of documented intermediate- to high- severity forest live biomass loss events and their drivers. 
 Records were compiled from the primary scientific literature and represent individual mortality events with elevated live biomass loss (typically ≥15% standing dead trees) occurring after the year 2000.
 
-## Associated manuscript
+## Associated manuscript & data citation
 
 This database was compiled as part of a global review of drivers of forest biomass loss:
 
@@ -46,11 +46,6 @@ The `DriverGroup` field assigns each record to one of the following categories b
 | permafrost thaw |
 | other |
 
-## Data citation
-
-If you use this database, please cite:
-
-> Anderson-Teixeira et al. (*in preparation*). Global drivers and mitigation of live forest biomass loss. *[Global Change Biology]*. DOI: [placeholder]
 
 ## License
 
