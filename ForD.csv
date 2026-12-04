@@ -411,9 +411,9 @@ lat,long,coordinate.precision,DriverGroup,primary.citation.key,primary.citation.
 21.47,-99.19,decimal degrees to two digits,biotic disturbance,sáenz-romero_recent_2020,10.1139/cjfr-2019-0329
 19.89,-97.96,decimal degrees to two digits,biotic disturbance,sáenz-romero_recent_2020,10.1139/cjfr-2019-0329
 19.5984,-100.26,decimal degrees to two digits,biotic disturbance,sáenz-romero_recent_2020,10.1139/cjfr-2019-0329
--40.592389,-71.1425,decimal degrees to four digits,heat and drought,rodríguez-catón_radial_2019,http://dx.doi.org/10.3390/f10060489
--41.261639,-71.282611,decimal degrees to six digits,heat and drought,rodríguez-catón_radial_2019,http://dx.doi.org/10.3390/f10060489
--41.778056,-71.589167,decimal degrees to six digits,heat and drought,rodríguez-catón_radial_2019,http://dx.doi.org/10.3390/f10060489
+-40.592389,-71.1425,decimal degrees to four digits,heat and drought,rodríguez-catón_radial_2019,10.3390/f10060489
+-41.261639,-71.282611,decimal degrees to six digits,heat and drought,rodríguez-catón_radial_2019,10.3390/f10060489
+-41.778056,-71.589167,decimal degrees to six digits,heat and drought,rodríguez-catón_radial_2019,10.3390/f10060489
 36.489846,-118.8529921,decimal degree to six,heat and drought,das_tree_2020,10.3120/0024-9637-66.4.164
 36.58443789,-118.7887905,decimal degrees to 7 digits,biotic disturbance,stephenson_which_2019,10.1111/1365-2745.13176
 60.3,-153.99,decimal degrees to 1 digit,biotic disturbance,csank_tree_2016,10.1002/eap.1365
@@ -431,7 +431,7 @@ lat,long,coordinate.precision,DriverGroup,primary.citation.key,primary.citation.
 38.75,21.681944,decimal degrees to 2 digits,heat and drought,raftoyannis_decline_2008,10.1080/11263500802151017
 46.299722,7.946944,decimal degrees to six digits,heat and drought,bigler_drought_2006,10.1007/s10021-005-0126-2
 46.24137,7.88074,decimal degrees to 5 digits,heat and drought,wermelinger_assessing_2008,10.1111/j.1365-2311.2007.00960.x
-46.297222,7.859444,decimal degrees to six digits,biotic disturbance,dobbertin_linking_2007,http://dx.doi.org/10.1100/tsw.2007.58
+46.297222,7.859444,decimal degrees to six digits,biotic disturbance,dobbertin_linking_2007,10.1100/tsw.2007.58
 48.75,9.25,,logging & forestry,petercord_zukuenftige_2008,https://www.researchgate.net/profile/Ralf_Petercord/publication/237231837_Zukunftige_Gefahrdung_der_Rotbuche_durch_rinden-_und_holzbrutende_Kafer_in_Baden-Wurttemberg/links/546e14500cf2b5fc17603b02.pdf
 43.37386895,6.609677235,decimal degrees to 8 digits,wildfire,vennetier_etude_2008,https://www.researchgate.net/profile/Michel_Vennetier/publication/305699476_Etude_de_l'impact_d'incendies_de_foret_repetes_sur_la_biodiversite_et_sur_les_sols_Recherche_d'indicateurs_Rapport_final/links/579a2e3c08ae7b940a8a95c5/Etude-de-limpact-dincendies-de-foret-repetes-sur-la-biodiversite-et-sur-les-sols-Recherche-dindicateurs-Rapport-final.pdf
 35.502232,-93.425881,decimal degrees to 6 digits,heat and drought,starkey_oak_2004,https://www.fs.usda.gov/treesearch/pubs/6547
@@ -773,9 +773,9 @@ lat,long,coordinate.precision,DriverGroup,primary.citation.key,primary.citation.
 41.983333,127.45,Minutes,biotic disturbance,huang_impacts_2010,10.1016/j.ecolind.2010.03.015
 35.2,110,Degrees,biotic disturbance,yan_red_2005,10.1007/s10531-004-0697-9
 26.198154,115.141697,other,biotic disturbance,zhao_pine_2008,10.1007/978-4-431-75655-2_4
-31,103.4,decimal degrees to 0 digits,other,zeng_assessing_2016,http://dx.doi.org/10.3390/rs8030252
-5.3,-52.883333,minute,other,pillet_disentangling_2018,http://dx.doi.org/10.1111/1365-2745.12876
--21.1789,165.2667,minute,wildfire,blanchard_drivers_2021,http://dx.doi.org/10.1016/j.ppees.2021.125630
+31,103.4,decimal degrees to 0 digits,other,zeng_assessing_2016,10.3390/rs8030252
+5.3,-52.883333,minute,other,pillet_disentangling_2018,10.1111/1365-2745.12876
+-21.1789,165.2667,minute,wildfire,blanchard_drivers_2021,10.1016/j.ppees.2021.125630
 9.21,-79.745,second,storms,gora_contributions_2021,10.1002/ecy.3541
 2.9682,102.2777,second,biotic disturbance,luskin_wildlife_2021,10.1098/rspb.2021.0001
 -3.78,-73.3,minute,storms,negrón-juárez_vulnerability_2018,10.1088/1748-9326/aabe9f
@@ -790,14 +790,14 @@ lat,long,coordinate.precision,DriverGroup,primary.citation.key,primary.citation.
 -2.166667,103,minute,long-term agriculture,kotowska_quantifying_2015,10.1111/gcb.12979
 -1.493333,120.056667,minute,shifting agriculture,leuschner_conversion_2013,10.1007/s10457-013-9628-7
 -1.8936,34.6857,decimal degree to four digits,biotic disturbance,morrison_elephant_2016,10.1111/1365-2745.12517
-4.9618,117.6892,other,heat and drought,lingenfelder_detection_2009,http://dx.doi.org/10.1007/s11258-008-9568-x
+4.9618,117.6892,other,heat and drought,lingenfelder_detection_2009,10.1007/s11258-008-9568-x
 62.454,-114.3718,other,wildfire,walker_crossscale_2018,10.1111/gcb.14287
 16.33333,-86.5,other,storms,cahoon_mass_2003,10.1046/j.1365-2745.2003.00841.x
 9.5333312,138.1166662,decimal degrees to seven digits,storms,kauffman_micronesian_2010,10.1007/s13157-010-0114-y
 -20.904169,35.062752,decimal degrees to seven digits,storms,macamo_mangrove_2016,10.1016/j.aquabot.2016.05.004
 -25.35507858,31.88942811,other,biotic disturbance,shannon_utilization_2008,10.1017/S0266467408004951
 -16.25,-61.666667,minute,logging & forestry,veldman_selective_2009,10.1016/j.foreco.2009.07.024
-19.4964,-155.4662,other,wildfire,ainsworth_effects_2013,https://doi-org.smithsonian.idm.oclc.org/10.1071/WF12135
+19.4964,-155.4662,other,wildfire,ainsworth_effects_2013,10.1071/WF12135
 18.75,-70.5,other,storms,gannon_reconstructing_2014,10.1657/1938-4246-46.4.767
 -5,-60,degree,wildfire,pontes-lopes_droughtdriven_2021,10.1098/rspb.2021.0094
 -18.3363,146.2259,other,storms,asbridge_extent_2018,10.1002/ece3.4485
@@ -875,7 +875,7 @@ lat,long,coordinate.precision,DriverGroup,primary.citation.key,primary.citation.
 61.3,-121.3,minute,permafrost thaw,baltzer_forests_2014,10.1111/gcb.12349
 67.58,134.7713889,second,permafrost thaw,turetsky_permafrost_2019,https://www.nature.com/articles/d41586-019-01313-%204
 17.04333333,122.3827778,second,storms,yap_dynamic_2016,10.1111/jvs.12358
-24.75944444,121.5661111,second,storms,su_multistemming_2020,https://onlinelibrary.wiley.com/doi/abs/10.1111/jvs.12858
+24.75944444,121.5661111,second,storms,su_multistemming_2020,10.1111/jvs.12858
 23.9136,120.879,decimal degrees to four digits,storms,chang_damage_2017,https://www.tfri.gov.tw/en/News_Content2.aspx?n=7589&s=15232
 15.6324,99.217,decimal degrees to four digits,wildfire,trouvé_disentangling_2020,10.1111/1365-2745.13343
 51.77,-1.34,decimal degrees to four digits,biotic disturbance,needham_forest_2016,10.1111/1365-2745.12545
