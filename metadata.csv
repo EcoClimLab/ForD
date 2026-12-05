@@ -4,4 +4,6 @@ Column,Field,Description,Type,Variable.Codes,Units
 3,coordinate.precision,"Precision of coordinates, as reported by source or estimated from maps",character (string),degree- rounded to nearest degree or rough fraction of a degree; minute- reported to the nearest minute in original source; second- reported to the nearest second in original source; decimal degrees to [n] digits- reported in decimal degrees to n digits,-
 4,DriverGroup,Standardized driver grouping derived from the primary proximate driver by exportForD.R,character (string),"heat and drought, storms, biotic disturbance, wildfire, fuelwood harvest, logging & forestry, long-term agriculture, shifting agriculture, mining & energy, settlements & infrastructure, permafrost thaw, other",-
 5,primary.citation.key,"Citation key for original study, in format auth+_+veryshorttitle+_+year (all lowercase)",character (string),-,-
-6,primary.citation.doi,"Digital object identifier (DOI) of the primary (original) study. If no DOI, field lists URL or citation.",character (string),-,-
+6,primary.citation.doi,Digital object identifier (DOI) of the primary (original) study.,character (string),-,-
+7,secondary.citation.key,"Citation key for secondary study from which compiled data from primary studies were obtained, in format auth+_+veryshorttitle+_+year (all lowercase)",character (string),-,-
+8,secondary.citation.doi,Digital object identifier (DOI) of secondary study from which compiled data from primary studies were obtained.,character (string),-,-
